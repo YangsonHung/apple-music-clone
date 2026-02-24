@@ -27,5 +27,5 @@ dist-ssr
 *.png
 !public/**/*.png
 
-# Pencil generated images
-images/
+# Pencil generated images (root level only)
+/images/
